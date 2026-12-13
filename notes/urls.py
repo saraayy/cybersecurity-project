@@ -8,5 +8,5 @@ urlpatterns = [
     path('logout', views.logoutView, name='logout'),
     path('add/', views.addNote, name='add_note'),
     path('delete/<int:note_id>/', views.deleteNote, name='delete_note'),
-    #path('debug-test/', views.debug_test),
+    path('debug-test/', views.debug_test),
 ]
